@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPS Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>KPS Тест</h1>
+
+        <p>Выберите режим:</p>
+        <div class="mode-buttons">
+            <button class="modeBtn" data-time="10">10 сек</button>
+            <button class="modeBtn" data-time="30">30 сек</button>
+            <button class="modeBtn" data-time="60">1 мин</button>
+            <button class="modeBtn" data-time="900">15 мин</button>
+        </div>
+
+        <div id="game" class="hidden">
+            <button id="clickBtn">Кликни меня!</button>
+            <p>Время осталось: <span id="time"></span> сек</p>
+            <p>Кликов: <span id="clicks">0</span></p>
+            <p>KPS: <span id="kps">0</span></p>
+        </div>
+
+        <div id="result" class="hidden">
+            <h2>Итог</h2>
+            <p>Кликов: <span id="finalClicks">0</span></p>
+            <p>KPS: <span id="finalKPS">0</span></p>
+            <button id="restartBtn">Начать заново</button>
+        </div>
+
+        <div id="ad">
+            <!-- Место для рекламы -->
+            <p>Реклама здесь</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
